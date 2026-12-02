@@ -1,17 +1,24 @@
-# first_flutter_app
+# Лабораторная работа №3. Знакомство с Flutter
 
-A new Flutter project.
+**ФИО:** Гиленко Анна
+**Группа:** ИСП-241
+**Дата:** 02.12.2026
 
-## Getting Started
+## Что изучено
+- Основы кроссплатформенного фреймворка Flutter.
+- Структура Flutter-проекта.
+- Понятие виджета (Widget) и дерева виджетов.
+- Управление состоянием с помощью `StatefulWidget` и `setState()`.
+- Работа с Hot Reload и Hot Restart.
+- Использование Flutter DevTools (Flutter Inspector).
 
-This project is a starting point for a Flutter application.
+## Скриншоты
 
-A few resources to get you started if this is your first Flutter project:
+### 1. Запуск стандартного приложения
+![Шаг 1](img/step1_Gilenko.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### 2. Пуш в GitHub
+![Шаг 2](img/step2_Gilenko.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 3. Flutter DevTools (Inspector)
+![Шаг 3](img/step3_Gilenko.png)
